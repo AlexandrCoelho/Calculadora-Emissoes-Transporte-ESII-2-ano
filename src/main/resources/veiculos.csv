@@ -1,0 +1,5 @@
+﻿empresa;matricula;tipoVeiculo;tipoCombustivel;modoTransporte;capacidadeTonelada;consumoMedio
+Empresa Alfa;11-AA-22;CAMIAO;DIESEL;RODOVIARIO;12;5.5
+Empresa Alfa;22-BB-44;CAMIAO;GASOLINA;RODOVIARIO;5;14
+Transportes Rocha;77-CC-99;CARRO;ELETRICO;RODOVIARIO;1;60
+Logistica XPTO;12-DD-34;VAGAO;DIESEL;FERROVIARIO;80;1.2

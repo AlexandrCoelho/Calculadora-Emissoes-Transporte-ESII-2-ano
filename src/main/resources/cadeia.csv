@@ -1,0 +1,6 @@
+﻿tipo;empresa;matricula;distancia;carga;consumo;distanciaVazio;descricao;hubNome;tempoHoras
+CAD;Cadeia Norte;;;;;;Cadeia de abastecimento norte;;
+TO;Empresa Alfa;11-AA-22;500;10;55;0;Transporte Inicial;;
+HO;Empresa Alfa;;;;;;Paragem em Gaia;Hub Gaia;5
+TO;Empresa Alfa;11-AA-22;200;5;30;10;Entrega Porto;;
+HO;Empresa Alfa;;;;;;Descarga final;Hub Porto;3.5

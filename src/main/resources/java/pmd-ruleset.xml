@@ -1,0 +1,44 @@
+<ruleset xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="PMD-Rules"
+  xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 http://pmd.sourceforge.net/ruleset_2_0_0.xsd">
+
+  <description>
+    Conjunto de regras PMD aplicadas ao projeto. Focamo-nos em:
+    - Prevenir classes excessivamente complexas (God Class, CBO)
+    - Controlar a complexidade cognitiva e ciclomática
+    - Limite de importações por classe (máx. 30)
+    - Garantir boa manutenibilidade e baixo acoplamento
+  </description>
+
+  <!-- Complexidade Cognitiva -->
+  <rule ref="category/java/design.xml/CognitiveComplexity">
+    <properties>
+      <property name="reportLevel" value="15" />
+    </properties>
+  </rule>
+
+  <!-- God Class -->
+  <rule ref="category/java/design.xml/GodClass">
+    <priority>5</priority>
+  </rule>
+
+  <rule ref="category/java/design.xml/ExcessiveImports">
+    <properties>
+      <property name="minimum" value="30"/>
+    </properties>
+  </rule>
+
+  <!-- Acoplamento -->
+  <rule ref="category/java/design.xml/CouplingBetweenObjects">
+    <priority>5</priority>
+  </rule>
+
+  <!-- Complexidade Ciclomática -->
+  <rule ref="category/java/design.xml/CyclomaticComplexity">
+    <properties>
+      <property name="classReportLevel" value="80" />
+      <property name="methodReportLevel" value="10" />
+      <property name="cycloOptions" value="" />
+    </properties>
+  </rule>
+</ruleset>
